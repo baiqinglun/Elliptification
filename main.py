@@ -153,7 +153,7 @@ def analyze_image(path: str, output_dir: str):
 
 def main():
 	root_dir = os.path.dirname(__file__)
-	base_dir = os.path.join(root_dir, "2.0m")
+	base_dir = os.path.join(root_dir, "1.2m")
 	img_dir = os.path.join(base_dir, "Data")
 	out_contour_dir = os.path.join(base_dir, "Out", "Contour")
 	out_csv_dir = os.path.join(base_dir, "Out", "Csv")

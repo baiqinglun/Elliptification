@@ -78,7 +78,5 @@ def plot_all_curves():
 	plt.close()
 	print(f"汇总曲线图已保存为: {out_path}")
 
-
 if __name__ == "__main__":
 	plot_all_curves()
-
